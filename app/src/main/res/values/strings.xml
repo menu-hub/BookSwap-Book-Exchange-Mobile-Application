@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bookswap App</string>
+
+    <string name="first_slide">Give Your Books a Second Life</string>
+    <string name="second_slide">Fast Delivery</string>
+    <string name="third_slide">Good Service</string>
+
+
+    <string name="description">Turn your unused books into cash and discover new reads at affordable prices. Our app lets you easily lised books you no longer need, connect with buyers, and explore a world of second-hand treasures - all from the comfort of your home.</string>
+    </resources>
