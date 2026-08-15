@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Grade5Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">16dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="OLButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="ALButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="ScienceButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="MathsButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="CommerceButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TechnologyButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="ArtsButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:backgroundTint">@color/teal_700</item>
+        <item name="android:textColor">#191970</item>
+        <item name="android:background">@drawable/rounded_button_darkblue</item>
+        <item name="android:fontFamily">@font/aclonica</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+
+</resources>

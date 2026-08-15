@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1029762624533",
+    "project_id": "bookswap-app-d903f",
+    "storage_bucket": "bookswap-app-d903f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029762624533:android:53039ccff717501119321c",
+        "android_client_info": {
+          "package_name": "com.example.bookswapapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTdJC5TIGKt4ReOEaEXu13aGw8g1MmPew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

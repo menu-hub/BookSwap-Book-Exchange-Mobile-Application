@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.Grade5Activity">
+
+    <!-- Background Image -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/background_grade5"
+        android:scaleType="centerCrop" />
+
+    <!-- Semi-transparent Overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grade 5 Subjects"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#0000CD"
+            android:fontFamily="@font/aclonica"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btn_sinhala"
+            style="@style/Grade5Button"
+            android:text="Sinhala" />
+
+        <Button
+            android:id="@+id/btn_maths"
+            style="@style/Grade5Button"
+            android:text="Maths" />
+
+        <Button
+            android:id="@+id/btn_buddhism"
+            style="@style/Grade5Button"
+            android:text="Buddhism" />
+
+        <Button
+            android:id="@+id/btn_parisaraya"
+            style="@style/Grade5Button"
+            android:text="Parisaraya" />
+
+        <Button
+            android:id="@+id/btn_english"
+            style="@style/Grade5Button"
+            android:text="English" />
+
+        <Button
+            android:id="@+id/btn_tamil"
+            style="@style/Grade5Button"
+            android:text="Tamil" />
+
+    </LinearLayout>
+
+</FrameLayout>

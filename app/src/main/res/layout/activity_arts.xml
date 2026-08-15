@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/commerceMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.ArtsActivity">
+
+    <!-- Background Image -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/background_grade5"
+        android:scaleType="centerCrop" />
+
+    <!-- Semi-transparent overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Arts"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#0000CD"
+            android:fontFamily="@font/aclonica"
+            android:layout_marginBottom="24dp"
+            android:gravity="center" />
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btn_social"
+            style="@style/OLButton"
+            android:text="Social Science/Applied Science" />
+
+        <Button
+            android:id="@+id/btn_civilization"
+            style="@style/OLButton"
+            android:text="Religious and Civilization" />
+
+        <Button
+            android:id="@+id/btn_aesthatic"
+            style="@style/OLButton"
+            android:text="Aesthatic" />
+
+        <Button
+            android:id="@+id/btn_languages"
+            style="@style/OLButton"
+            android:text="Languages" />
+
+    </LinearLayout>
+
+</FrameLayout>

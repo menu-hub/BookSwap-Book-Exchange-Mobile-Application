@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/alMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activities.AlActivity">
+
+    <!-- Background Image -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/background_grade5"
+        android:scaleType="centerCrop" />
+
+    <!-- Semi-transparent overlay for readability -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+         />
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A/L Subjects"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#0000CD"
+            android:fontFamily="@font/aclonica"
+            android:layout_marginBottom="24dp"
+            android:gravity="center" />
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btn_bio"
+            style="@style/ALButton"
+            android:text="Biology" />
+
+        <Button
+            android:id="@+id/btn_maths3"
+            style="@style/ALButton"
+            android:text="Maths" />
+
+        <Button
+            android:id="@+id/btn_commerce"
+            style="@style/ALButton"
+            android:text="Commerce" />
+
+        <Button
+            android:id="@+id/btn_arts"
+            style="@style/ALButton"
+            android:text="Arts" />
+
+        <Button
+            android:id="@+id/btn_technology"
+            style="@style/ALButton"
+            android:text="Technology" />
+
+    </LinearLayout>
+
+</FrameLayout>
